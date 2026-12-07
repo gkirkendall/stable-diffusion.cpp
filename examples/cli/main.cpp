@@ -526,6 +526,9 @@ bool save_results(const SDCliParams& cli_params,
             }
         }
         LOG_INFO("%d/%d images saved", sucessful_reults, num_results);
+        if (generated_audio != nullptr) {
+            write_audio_sidecar(get_video_audio_sidecar_path(cli_params));
+        }
         return sucessful_reults != 0;
     }
 

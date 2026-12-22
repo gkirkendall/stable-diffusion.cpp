@@ -101,11 +101,13 @@ API and command-line option may change frequently.***
   - [IP-Adapter](./docs/models/ip_adapter.md) support (SD 1.5 and SDXL, including Plus)
   - Control Net support with SD 1.5
   - [ADetailer](./docs/models/adetailer.md)
+  - PBR material maps with [Comfy Tatami](./docs/models/comfy_tatami.md)
   - LoRA support, same as [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#lora)
   - [Textual inversion embeddings](./docs/embeddings.md) for SD 1.x/2.x/SDXL via `--embd-dir` and `<embedding:...>` tags
   - Latent Consistency Models support (LCM/LCM-LoRA)
   - Faster and memory efficient latent decoding with [TAESD](./docs/models/taesd.md)
-  - Upscale images with [ESRGAN or MoSR](./docs/models/esrgan.md) and [Kandinsky ImageSR 2.0](./docs/models/kandinsky_imagesr.md)
+  - Upscale images with [ESRGAN or MoSR](./docs/models/esrgan.md)
+  - Enhance images at 1× or upscale by 2× or 4× with [Kandinsky ImageSR 2.0 and Flash](./docs/models/kandinsky_imagesr.md)
 - Supported backends
   - CPU (AVX, AVX2 and AVX512 support for x86 architectures)
   - CUDA
@@ -181,7 +183,7 @@ Start the server:
 ./bin/sd-server --model-dir ../models
 ```
 
-Open <http://127.0.0.1:1234/>, choose **SD 1.x** in **Recipe**, select the
+Open <http://127.0.0.1:8368/>, choose **SD 1.x** in **Recipe**, select the
 checkpoint, and click **Load models**. Enter a prompt and click **Generate**.
 See the [Web UI guide](./examples/server/README.md#web-ui) for the full workflow.
 
